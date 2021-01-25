@@ -1,0 +1,1 @@
+Iris McReynolds, Silas’s mother, is the queen of Sami City and the daughter of Osaka Pitkin. She is the oldest of 5 children. 
