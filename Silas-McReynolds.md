@@ -1,1 +1,1 @@
-Silas McReynolds is the first ever Pregnant male Tailless Wolf to give birth naturally
+Silas McReynolds is the first ever Pregnant male Tailless Wolf to give birth naturally. Iris is his mother, and Kaleb is his father.
